@@ -19,7 +19,7 @@ showLoader();
 
 const crypto = localStorage.getItem("ahmad_script_uid");
 if (crypto) {
-    fetch(`https://ahmad-bhai-codes-shop.vercel.app/f?id=${crypto}`)
+    fetch(`https://ms-api-pro.vercel.app/f?id=${crypto}`)
         .then(res => res.text())
         .then(data => {
             hideLoader();
